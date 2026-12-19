@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MINIGAMES</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="head">
+        <nav class="navbar navbar-expand-md navbar-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand logo" href="index.html">
+                    <img src="data:image/webp;base64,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" alt="Minigames logo">
+                    <p>MiniGames</p>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-nav" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="main-nav">
+                    <ul class="navbar-nav about">
+                    <li class="nav-item"><a href="index.html">Home</a></li>
+                    <li class="nav-item"><a href="register.html">Register</a></li>
+                    <li class="nav-item"><a href="index.html#games">Games</a></li>
+                    <li class="nav-item"><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+
+    <div class="hero">
+        <div class="hero-sub">
+            <h1>Play Free Retro Mini Games</h1>
+            <p>Jump right into the arcade! Test your luck, reflex, logic, and strategy <br>
+            directly in your browser with zero installation needed.</p>
+        </div>
+
+        <div class="hero-sub1">
+            <button class="button1">Explore All Games &darr;</button>
+            <button class="button2">Join As Player</button>
+        </div>
+    </div>
+
+    <div class="games-section container" id="games">
+        <div class="games-intro">
+            <div><span class="first-head">CHOOSE YOUR CHALLENGE</span></div>
+            <h2>Available Mini Games</h2>
+            <p>Cards are dynamically rendered from JSON data via JavaScript.</p>
+        </div>
+        <div class="games-list row g-4 justify-content-center" id="games-list"></div>
+    </div>
+
+    <div class="descriptive">
+        <!-- desc1 -->
+
+        <div class="to-know">
+            <div class="image">
+                <img src="./images/thunder.svg">
+            </div>
+
+            <div class="desc">
+                <h3>Instant Fun</h3>
+                <p>No downloads, accounts, or setup. Pick a game, check the rules, and play instantly.</p>
+            </div>
+        </div>
+
+        <!-- desc2 -->
+
+        <div class="to-know">
+            <div class="image">
+                <img src="./images/brain.svg">
+            </div>
+
+            <div class="desc">
+                <h3> Mental Workout</h3>
+                <p>Sharpen your deduction, working memory, and tactical foresight across 4 unique titles.</p>
+            </div>
+        </div>
+
+        <!-- decs3 -->
+
+        <div class="to-know">
+            <div class="image">
+                <img src="./images/phone.svg">
+            </div>
+
+            <div class="desc">
+                <h3> Fully Responsive</h3>
+                <p>Seamless experience across phones, tablets, and desktop computers.</p>
+            </div>
+        </div>
+
+
+    </div>
+
+    </main>
+    <footer class="site-footer">Mini Games Hub &copy; 2026 &middot; Built with HTML5, CSS3, Bootstrap 5 and Vanilla JavaScript</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
